@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LEECH BABY</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Diz ao navegador onde achar o "three" quando o main.js fizer import -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <!-- O main.js procura por este elemento. Sem ele, dá erro. -->
+    <div id="container3D"></div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

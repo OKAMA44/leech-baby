@@ -1,0 +1,24 @@
+Style
+ · CSS
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+ 
+body {
+  background-image: url("background.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+}
+ 
+#container3D {
+  position: fixed;
+  inset: 0;
+}
+ 
+#container3D canvas {
+  display: block;
+}
